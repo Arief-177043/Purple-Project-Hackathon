@@ -1,0 +1,26 @@
+node_modules
+dist
+.env
+.env.local
+.lovable
+.vscode
+.idea
+*.log
+npm-debug.log*
+.DS_Store
+*.local
+.cache
+
+# Git
+.git
+.gitignore
+
+# Docker
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+# Tests (if you add them later)
+coverage
+*.test.ts
+*.test.tsx
